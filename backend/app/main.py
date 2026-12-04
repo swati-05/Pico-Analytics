@@ -8,6 +8,7 @@ from geoip_utils import get_location
 from useragent_utils import get_device_info
 from hash_utils import get_visitor_hash
 from sqlalchemy import func
+from fastapi.responses import FileResponse
 
 app = FastAPI(
     title="Pico Analyzer",
