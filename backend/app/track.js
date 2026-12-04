@@ -1,7 +1,7 @@
 (function () {
   var script = document.currentScript;
   var siteId = script.getAttribute("data-site-id");
-  var endpoint = script.getAttribute("data-endpoint") || "http://localhost:8000/collect";
+  var endpoint = script.getAttribute("data-endpoint") || "https://pico-analytics.onrender.com/";
 
   if (!siteId) {
     console.warn("Pico Analyzer: missing data-site-id attribute");
