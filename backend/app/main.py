@@ -95,4 +95,6 @@ def get_site_stats(site_id: str, db: Session = Depends(get_db)):
         "top_devices": top_devices,
     }    
 
-  
+@app.get("/track.js")
+def serve_tracking_script():
+    return FileResponse("track.js", media_type="application/javascript")  
